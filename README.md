@@ -26,7 +26,7 @@ https://github.com/Firdous-Qaiser/Book_manager_reactnative_app/blob/main/app/scr
 
 ### Authentication Screen
 
-
+https://github.com/Firdous-Qaiser/Book_manager_reactnative_app/blob/main/app/screenshots/auth_screen.gif
 
 ---
 
