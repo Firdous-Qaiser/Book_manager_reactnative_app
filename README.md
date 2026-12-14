@@ -12,7 +12,7 @@ https://github.com/Firdous-Qaiser/Book_manager_reactnative_app/blob/main/app/scr
 
 ### My Library Screen
 
-https://github.com/Firdous-Qaiser/Book_manager_reactnative_app/blob/main/app/screenshots/myLibrary.gif
+https://github.com/Firdous-Qaiser/Book_manager_reactnative_app/blob/main/app/screenshots/my_Library.gif
 
 ### Search Books Screen
 
