@@ -68,8 +68,8 @@ https://github.com/Firdous-Qaiser/Book_manager_reactnative_app/blob/main/app/scr
 - Appwrite Authentication
 
 ### Book Management
-- Search Books Using Google Books API
-- Add and Manage Books in Appwrite Database
+- Search for Books
+- Add and Manage Books
 - Update Reading Status
 - View Book Details
 
