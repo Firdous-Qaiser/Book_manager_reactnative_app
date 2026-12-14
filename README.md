@@ -8,7 +8,7 @@ A mobile application built with **React Native**, **Expo**, and **TypeScript** t
 
 ### Home Screen
 
-<!-- Add Home Screen GIF -->
+https://github.com/Firdous-Qaiser/Book_manager_reactnative_app/blob/main/app/screenshots/home_screen.gif
 
 ### My Library Screen
 
