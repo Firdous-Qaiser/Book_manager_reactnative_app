@@ -16,7 +16,7 @@ https://github.com/Firdous-Qaiser/Book_manager_reactnative_app/blob/main/app/scr
 
 ### Search Books Screen
 
-https://github.com/Firdous-Qaiser/Book_manager_reactnative_app/blob/main/app/screenshots/home_screen.gif
+https://github.com/Firdous-Qaiser/Book_manager_reactnative_app/blob/main/app/screenshots/book_search.gif
 
 ### Profile Screens
 
