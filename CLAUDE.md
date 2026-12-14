@@ -1,1 +1,1 @@
-@AGENTS.md
+npn@AGENTS.md
