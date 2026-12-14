@@ -20,7 +20,7 @@ https://github.com/Firdous-Qaiser/Book_manager_reactnative_app/blob/main/app/scr
 
 ### Profile Screens
 
-https://github.com/Firdous-Qaiser/Book_manager_reactnative_app/blob/main/app/screenshots/profile_information.gif
+https://github.com/Firdous-Qaiser/Book_manager_reactnative_app/blob/main/app/screenshots/profile_data.gif
 
 https://github.com/Firdous-Qaiser/Book_manager_reactnative_app/blob/main/app/screenshots/profile_setting.gif
 
