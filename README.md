@@ -18,10 +18,6 @@ A mobile application built with **React Native**, **Expo**, and **TypeScript** t
 
 <!-- Add Search Books GIF -->
 
-### Book Details Screen
-
-<!-- Add Book Details GIF -->
-
 ### Profile Screen
 
 <!-- Add Profile Screen GIF -->
@@ -98,12 +94,6 @@ Install dependencies:
 
 ```bash
 npm install
-```
-
-Configure your `.env` file:
-
-```env
-EXPO_PUBLIC_GOOGLE_BOOK_APP_ID=your_google_books_api_key
 ```
 
 Start the development server:
